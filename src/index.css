@@ -1,0 +1,59 @@
+:root {
+  --ink: #132329;
+  --ink-soft: #2a4149;
+  --paper: #e8eef1;
+  --paper-deep: #d5e0e5;
+  --teal: #1f9e90;
+  --teal-bright: #2ec4b6;
+  --ember: #ff6b4a;
+  --ember-deep: #e04f30;
+  --panel: rgba(255, 255, 255, 0.72);
+  --line: rgba(19, 35, 41, 0.12);
+  --shadow: 0 18px 50px rgba(19, 35, 41, 0.12);
+  --radius: 18px;
+  --font-display: 'Fraunces Variable', Georgia, serif;
+  --font-body: 'Sora Variable', sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overscroll-behavior: none;
+  background:
+    radial-gradient(1200px 700px at 12% -10%, rgba(46, 196, 182, 0.18), transparent 55%),
+    radial-gradient(900px 600px at 100% 0%, rgba(255, 107, 74, 0.14), transparent 50%),
+    linear-gradient(165deg, #f3f7f8 0%, #e4ecef 48%, #d9e5ea 100%);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: rgba(46, 196, 182, 0.28);
+}
