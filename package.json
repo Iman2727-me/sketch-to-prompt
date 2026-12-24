@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "description": "Draw a diagram and get back a written description another AI can use without seeing the image.",
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=22.18.0"

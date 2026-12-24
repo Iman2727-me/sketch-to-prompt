@@ -98,6 +98,11 @@ The tests use stand-in AI servers on your own machine, so they need no key and c
 ## Limitations
 
 - It is a local tool. It has no user accounts, rate limiting or HTTPS, so do not put it on the public internet as it is.
+- This version has been tested against stand-in AI servers, not yet against the live Gemini service or another real provider.
 - Descriptions come from an AI model and can be wrong. Check the reasoning before relying on it.
 - Drawings are not saved. Reloading the page clears the canvas.
 - Over `:lan`, traffic between the tablet and the computer is not encrypted, including a key pasted into the app.
+
+## License
+
+[MIT](LICENSE)
