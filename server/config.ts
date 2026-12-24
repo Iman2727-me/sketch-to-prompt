@@ -14,8 +14,8 @@ export type ServerConfig = {
   port: number
 }
 
-/** Accepts image input and has a free tier, per Google's docs in December 2026. */
-export const DEFAULT_MODEL = 'gemini-helium'
+/** Listed as stable, with a free tier, in Google's docs in December 2026. */
+export const DEFAULT_MODEL = 'gemini-3.6-flash'
 export const DEFAULT_PORT = 5173
 
 type Env = Record<string, string | undefined>

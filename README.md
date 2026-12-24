@@ -33,7 +33,7 @@ The app was designed around Google Gemini. Create a key in [Google AI Studio](ht
 - Click **Add API key** in the app and paste it. It stays in that browser.
 - Copy `.env.example` to `.env`, set `GEMINI_API_KEY`, and restart.
 
-The default model is `gemini-helium`; set `GEMINI_MODEL` to change it. In December 2026 [Google's pricing page](https://ai.google.dev/gemini-api/docs/pricing) listed a free tier for it, and said free-tier content is used to improve Google's products.
+The default model is `gemini-3.6-flash`; set `GEMINI_MODEL` to change it. In December 2026 [Google's pricing page](https://ai.google.dev/gemini-api/docs/pricing) listed a free tier for it, and said free-tier content is used to improve Google's products.
 
 ### Any other service
 
